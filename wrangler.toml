@@ -1,3 +1,7 @@
+name = "你的worker名字" # 如果有原来有这行，保留原来的
+compatibility_date = "2026-12-12" # 如果有这行，保留原来的
+
+# 下面这部分是重点，新增或替换
 [assets]
-directory = "./dist"          # 替换为你的实际打包输出目录
-not_found_handling = "404-page"   # 匹配不到文件时返回 404.html
+directory = "./"
+not_found_handling = "404-page"
