@@ -1,7 +1,6 @@
-name = "你的worker名字" # 如果有原来有这行，保留原来的
-compatibility_date = "2026-12-12" # 如果有这行，保留原来的
+name = "1" 
+compatibility_date = "2026-12-12" 
 
-# 下面这部分是重点，新增或替换
 [assets]
 directory = "./"
 not_found_handling = "404-page"
