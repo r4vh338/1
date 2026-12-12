@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+    
+    <!-- 第一条：网站首页（最重要） -->
+    <url>
+        <loc>https://www.anaeat.top/</loc>
+        <lastmod>2026-12-12</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>1.0</priority>
+    </url>
+
+    <!-- 第二条：普通页面示例 -->
+    <url>
+       
+  <loc>https://anaeat.top/html/f/yszc</loc>
+        <lastmod>2026-12-01</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.1</priority>
+    </url>
+
+<url>
+       
+  <loc>https://anaeat.top/html/f/futk</loc>
+        <lastmod>2026-12-01</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.2</priority>
+    </url>
+
+
+    <!-- 第三条：文章/产品页面示例 -->
+    <url>
+        <loc>https://www.你的域名.com/blog/post-1</loc>
+        <lastmod>2026-12-10</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.6</priority>
+    </url>
+
+</urlset>
