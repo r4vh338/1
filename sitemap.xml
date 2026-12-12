@@ -12,29 +12,31 @@
     <!-- 第二条：普通页面示例 -->
     <url>
        
-  <loc>https://anaeat.top/html/f/yszc</loc>
+  <loc>
+https://anaeat.top/html/f/yszc
+</loc>
         <lastmod>2026-12-01</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.1</priority>
     </url>
 
+
 <url>
        
-  <loc>https://anaeat.top/html/f/futk</loc>
+  <loc>
+      https://anaeat.top/html/f/futk
+  </loc>
         <lastmod>2026-12-01</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.2</priority>
     </url>
 
-<loc>https://anaeat.top/wrangler.toml</loc>
-        <lastmod>2026-12-01</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.1</priority>
-    </url>
 
     <!-- 第三条：文章/产品页面示例 -->
     <url>
-        <loc>https://www.anaeat.top/404.html</loc>
+  <loc>
+    https://www.anaeat.top/404.html
+</loc>
         <lastmod>2026-12-10</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.6</priority>
