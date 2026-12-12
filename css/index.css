@@ -1,0 +1,152 @@
+/*Indx.html__样式文件*/
+
+* {
+                margin: 0;
+                padding: 0;
+                box-sizing: border-box;
+            }
+
+            body {
+                background-image: url("https://github.com/r4vh338/kk/blob/main/i2.jpg?raw=true");
+                background-attachment: fixed;
+                background-position: center;
+                background-size: 100%;
+                background-repeat: no-repeat;
+            }
+
+            i {
+                color: #0E2674;
+            }
+
+            a {
+                text-decoration: none;
+                color: #141516;
+            }
+
+            p {
+                background-image: linear-gradient(90deg, #D4AE1C, #22404F);
+                -webkit-background-clip: text;
+                -webkit-text-fill-color: transparent;
+                color: transparent;
+            }
+
+            .a-1 {
+                text-decoration: none;
+                color: #3319B9;
+                font-size: 12px;
+                color: #1854A2;
+                padding: 1px;
+                margin-right: 6px;
+                margin-left: 6px;
+            }
+
+            .a2 {
+                text-align: center;
+
+            }
+
+            .im1 {
+                width: 100px;
+                height: 100px;
+                border-radius: 80px;
+                position: relative;
+            }
+
+            .container {
+                margin: 0 auto;
+                padding: 20px;
+            }
+
+            .r1 {
+                background-image: linear-gradient(90deg, #8B91A2, #FE0202);
+                border-radius: 12px;
+                -webkit-text-fill-color: transparent;
+                color: transparent;
+                -webkit-background-clip: text;
+                background-clip: text;
+                animation: flow 8s linear infinite;
+            }
+
+            .r2 {
+                padding-top: 12px;
+                color: #8690BB;
+                font-size: 14px;
+                display: flex;
+            }
+
+            .profile {
+                text-align: center;
+                margin: 30px 0;
+            }
+
+            /*分开首页，主页*/
+            .grid {
+                margin-top: 6px;
+            }
+
+            .svg1 {
+                width: 24px;
+                height: 24px;
+                background-color: rgba(236, 236, 236, 0.1);
+            }
+
+            .svg2 {
+                width: 280px;
+                height: 60px;
+
+            }
+
+            .svg3 {
+                width: 23px;
+                height: 23px;
+
+
+
+            }
+
+            .txt1 {
+                text-align: center;
+                margin: 5px;
+                margin-bottom: 20px;
+                color: #151313;
+                font-size: 16px;
+            }
+
+            .txt2 {
+                text-align: center;
+
+            }
+
+            .cz1 {
+                color: #000;
+                font-size: 13px;
+                font-weight: bold;
+
+            }
+
+            /*主要部分*/
+            .card {
+                margin-top: 8px;
+                margin-bottom: 8px;
+                background-color: rgba(123, 121, 121, 0.09);
+                border-radius: 16px;
+                padding: 20px;
+                box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+                border: 1px solid rgba(105, 107, 108, 0.21);
+                transition: transform 0.2s ease;
+            }
+
+            .card:hover {
+                background-color: rgba(175, 169, 169, 0.70);
+            }
+
+            /*动画*/
+            .card:hover {
+                transform: translateY(-8px);
+                box-shadow: 0 1px 19px rgba(26, 28, 30, 0.73);
+                border-color: rgba(123, 121, 121, 0.09);
+                background: rgba(123, 121, 121, 0.09);
+                border-radius: 12px;
+                cursor: pointer;
+
+            }
