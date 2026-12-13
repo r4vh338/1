@@ -3,7 +3,7 @@
     
     <!-- 第一条：网站首页（最重要） -->
     <url>
-        <loc>https://www.anaeat.top/</loc>
+        <loc>https://www.anaeat.top/index.html</loc>
         <lastmod>2026-12-12</lastmod>
         <changefreq>daily</changefreq>
         <priority>1.0</priority>
